@@ -1,0 +1,17 @@
+<div *ngIf="guitar">
+
+  <h2>{{ guitar.name }}</h2>
+
+  <p><strong>Brand:</strong> {{ guitar.brand }}</p>
+
+  <p><strong>Price:</strong>
+    {{ guitar.price | currency:'INR':'symbol':'1.0-0' }}
+  </p>
+
+  <img [src]="guitar.imageUrl" width="300">
+
+  <br><br>
+
+  <a routerLink="/home">⬅ Back to Home</a>
+
+</div>

@@ -1,0 +1,13 @@
+<div class="card">
+<h3> {{guitar.name}} </h3>   
+<p>
+  <strong>Brand:</strong>
+  {{ guitar.brand | brandBadge }}
+</p>
+<p><strong>Price:</strong>
+{{ guitar.price | currency:'INR':'symbol':'1.0-0'}}
+</p>
+
+<button (click) = "onAddToCart()">Add to Cart</button>
+
+</div>

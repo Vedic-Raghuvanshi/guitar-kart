@@ -1,0 +1,14 @@
+<h1> Welcome to Home Component</h1>
+
+<p>Explore our collection of guitars</p>
+
+<input type="text" placeholder="Search for a Guitar..." [(ngModel)]="searchText"
+  style="padding: 8px; width: 300px; margin-bottom: 15px;"
+/>
+
+<app-guitar-card
+  *ngFor="let guitar of guitars | guitarFilter:searchText"
+  [guitar]="guitar"
+  (addToCart)="handleAddToCart($event)">
+  
+</app-guitar-card>
